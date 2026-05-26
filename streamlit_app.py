@@ -271,9 +271,9 @@ with st.sidebar:
 
     model_name = st.selectbox(
         "모델 선택",
-        options=["gpt-5-mini", "gpt-5", "gpt-4.1-mini"],
+        options=["gpt-4o-mini", "gpt-4o", "gpt-4.1-mini"],  # ✅ 올바른 모델명
         index=0,
-        help="비용/속도 균형: gpt-5-mini (권장). 고정밀: gpt-5."
+        help="비용/속도 균형: gpt-5-mini (권장). 고정밀: gpt-4o."
     )
 
     if api_key_input:
